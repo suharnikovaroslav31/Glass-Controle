@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="glass-card">
+        <h1>Glass Control</h1>
+        <p>Твое новое пространство для управления делами в один слайд.</p>
+        <button class="btn" onclick="sendToBot()">Отправить данные</button>
+    </div>
+
+    <script>
+        let tg = window.Telegram.WebApp;
+        tg.expand(); // Разворачиваем на весь экран
+        tg.ready();
+
+        function sendToBot() {
+            // Эта функция отправит текст обратно боту
+            tg.sendData("Кнопка нажата! Привет из Mini App!");
+        }
+    </script>
+</body>
+</html>
